@@ -7,29 +7,7 @@ namespace MiPrimerMVC.Controllers
     {
         // Lista estática en memoria simulando una "base de datos" para esta demo.
         // En un proyecto real esto sería reemplazado por un DbContext (EF Core) inyectado por DI.
-        private static readonly List<Producto> _productos = new()
-        {
-            new Producto
-            {
-                Id = 1,
-                Nombre = "Teclado mecánico",
-                Descripcion = "Teclado mecánico retroiluminado RGB",
-                Precio = 49.99m,
-                Stock = 25,
-                Codigo = "TEC-0001",
-                FechaRegistro = DateTime.Now.AddDays(-10)
-            },
-            new Producto
-            {
-                Id = 2,
-                Nombre = "Mouse inalámbrico",
-                Descripcion = "Mouse ergonómico con sensor óptico",
-                Precio = 19.50m,
-                Stock = 60,
-                Codigo = "MOU-0002",
-                FechaRegistro = DateTime.Now.AddDays(-5)
-            }
-        };
+        private static readonly List<Producto> _productos = new() {};
 
         // GET: /Producto o /Producto/Index
         public IActionResult Index()
