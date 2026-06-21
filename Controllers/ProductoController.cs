@@ -5,8 +5,6 @@ namespace MiPrimerMVC.Controllers
 {
     public class ProductoController : Controller
     {
-        // Lista estática en memoria simulando una "base de datos" para esta demo.
-        // En un proyecto real esto sería reemplazado por un DbContext (EF Core) inyectado por DI.
         private static readonly List<Producto> _productos = new() {};
 
         // GET: /Producto o /Producto/Index
